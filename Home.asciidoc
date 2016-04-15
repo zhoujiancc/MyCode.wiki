@@ -1,0 +1,6 @@
+HiKey用Linaro カーネル取得先
+https://github.com/96boards/documentation/wiki/HiKey-Linaro-Debian-Download
+Android, Debianの構築手順
+ https://github.com/96boards/documentation/wiki/HiKeyGettingStarted
+ブートローダー、ATF、OP-TEEの構築手順
+https://github.com/96boards/documentation/wiki/HiKeyUEFI
