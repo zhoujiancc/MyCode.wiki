@@ -12,3 +12,6 @@ https://github.com/96boards/documentation/wiki/HiKeyUEFI
 
 2. depot_tools をクローン  
         `$ git clone https://chromium.googlesource.com/chromium/tools/depot_tools.git`  
+
+安卓编译
+https://community.arm.com/cn/b/blog/posts/hikey-streamline
