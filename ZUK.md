@@ -9,3 +9,19 @@ https://liufw.cn/177.html
 
 yc调度Magisk
 https://github.com/cjybyjk/WIPE_flashable/blob/master/README.md
+
+指纹
+init.qcom.rc
+ #fingerprint service
+service gx_fpd /system/bin/gx_fpd
+init.rc	↓
+ #add for fingerprint
+ #add for pfc
+ #add for goodix
+ 
+ service goodixfpd /system/bin/goodixfingerprinted
+ service fingerprintd /system/bin/fingerprintd
+
+ueventd.qcom.rc
+ # Fingerprint device 
+ 
